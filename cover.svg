@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 316" width="1200" height="316" role="img" aria-label="Aditya Pandey, machine learning and backend development">
+<defs>
+<linearGradient id="bg" x2="1" y2="0.3"><stop stop-color="#0b1429"/><stop offset="1" stop-color="#103947"/></linearGradient>
+<linearGradient id="s"><stop stop-color="#79abff"/><stop offset="1" stop-color="#5af4d0"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#79dce8" opacity=".32"/></pattern>
+</defs>
+<rect width="1200" height="316" rx="22" fill="url(#bg)"/>
+<rect x="650" y="16" width="530" height="280" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="62" y="61" width="42" height="5" rx="2" fill="#65f1d1"/>
+<text x="122" y="70" fill="#8ceadb" font-size="20" letter-spacing="4" font-weight="700">PYTHON DEVELOPER</text>
+<text x="58" y="161" fill="#f6faff" font-size="78" font-weight="700" letter-spacing="-3">Aditya Pandey</text>
+<text x="62" y="222" fill="#c2d7ef" font-size="30">Machine learning &amp; backend development</text>
+</g>
+<g fill="none" stroke="url(#s)" stroke-linecap="round" stroke-linejoin="round">
+<path opacity="0.09" stroke-width="1.6" transform="translate(0 -61)" d="M660 158 Q710 120 750 158 T829 158 C850 132 884 183 925 158 S998 82 1040 158 T1150 158"/>
+<path opacity="0.10" stroke-width="1.6" transform="translate(4 -54)" d="M660 158 Q710 124 750 158 T829 158 C850 129 884 188 925 158 S998 90 1040 158 T1150 158"/>
+<path opacity="0.11" stroke-width="1.6" transform="translate(8 -47)" d="M660 158 Q710 128 750 158 T829 158 C850 126 884 193 925 158 S998 98 1040 158 T1150 158"/>
+<path opacity="0.13" stroke-width="1.6" transform="translate(12 -40)" d="M660 158 Q710 132 750 158 T829 158 C850 123 884 198 925 158 S998 106 1040 158 T1150 158"/>
+<path opacity="0.14" stroke-width="1.6" transform="translate(16 -33)" d="M660 158 Q710 136 750 158 T829 158 C850 120 884 203 925 158 S998 114 1040 158 T1150 158"/>
+<path opacity="0.15" stroke-width="1.6" transform="translate(20 -26)" d="M660 158 Q710 140 750 158 T829 158 C850 117 884 208 925 158 S998 122 1040 158 T1150 158"/>
+<path opacity="0.16" stroke-width="1.6" transform="translate(24 -19)" d="M660 158 Q710 144 750 158 T829 158 C850 114 884 213 925 158 S998 130 1040 158 T1150 158"/>
+<path opacity="0.17" stroke-width="1.6" transform="translate(28 -12)" d="M660 158 Q710 148 750 158 T829 158 C850 111 884 218 925 158 S998 138 1040 158 T1150 158"/>
+<path opacity="0.19" stroke-width="1.6" transform="translate(32 -5)" d="M660 158 Q710 152 750 158 T829 158 C850 108 884 223 925 158 S998 146 1040 158 T1150 158"/>
+<path opacity="0.20" stroke-width="1.6" transform="translate(36 2)" d="M660 158 Q710 156 750 158 T829 158 C850 105 884 228 925 158 S998 154 1040 158 T1150 158"/>
+<path opacity="0.21" stroke-width="1.6" transform="translate(40 9)" d="M660 158 Q710 160 750 158 T829 158 C850 102 884 233 925 158 S998 162 1040 158 T1150 158"/>
+<path opacity="0.22" stroke-width="1.6" transform="translate(44 16)" d="M660 158 Q710 164 750 158 T829 158 C850 99 884 238 925 158 S998 170 1040 158 T1150 158"/>
+<path opacity="0.23" stroke-width="1.6" transform="translate(48 23)" d="M660 158 Q710 168 750 158 T829 158 C850 96 884 243 925 158 S998 178 1040 158 T1150 158"/>
+<path opacity="0.25" stroke-width="1.6" transform="translate(52 30)" d="M660 158 Q710 172 750 158 T829 158 C850 93 884 248 925 158 S998 186 1040 158 T1150 158"/>
+<path opacity="0.26" stroke-width="1.6" transform="translate(56 37)" d="M660 158 Q710 176 750 158 T829 158 C850 90 884 253 925 158 S998 194 1040 158 T1150 158"/>
+<path opacity="0.27" stroke-width="1.6" transform="translate(60 44)" d="M660 158 Q710 180 750 158 T829 158 C850 87 884 258 925 158 S998 202 1040 158 T1150 158"/>
+<path opacity="0.28" stroke-width="1.6" transform="translate(64 51)" d="M660 158 Q710 184 750 158 T829 158 C850 84 884 263 925 158 S998 210 1040 158 T1150 158"/>
+<path opacity="0.29" stroke-width="1.6" transform="translate(68 58)" d="M660 158 Q710 188 750 158 T829 158 C850 81 884 268 925 158 S998 218 1040 158 T1150 158"/>
+<path opacity="0.31" stroke-width="1.6" transform="translate(72 65)" d="M660 158 Q710 192 750 158 T829 158 C850 78 884 273 925 158 S998 226 1040 158 T1150 158"/>
+<path stroke-width="6" d="M703 158 H768 Q782 158 795 141 T822 158 H850 L868 185 L899 49 L931 256 L954 158 H981 Q995 158 1012 130 T1052 139 Q1061 158 1084 158 H1140"/>
+</g><circle cx="1140" cy="158" r="8" fill="#66f7d3"/></svg>
